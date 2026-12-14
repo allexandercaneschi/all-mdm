@@ -31,13 +31,13 @@ ENV HMDM_VARIANT=os
 ENV DOWNLOAD_CREDENTIALS=
 
 # ALL MDM: painel com a marca da ALL (publicado pelo repositório all-mdm-server)
-ENV HMDM_URL=https://github.com/allexandercaneschi/all-mdm-server/releases/download/v1.1.1/all-mdm-1.1.1.war
+ENV HMDM_URL=https://github.com/allexandercaneschi/all-mdm-server/releases/download/v1.2.0/all-mdm-1.2.0.war
 
 # ALL MDM: agente Android da ALL (publicado pelo repositório all-mdm-android)
 ENV AGENT_PKG=br.com.alltecnologias.mdm
 ENV AGENT_NAME="ALL MDM"
-ENV AGENT_VERSION=1.0.0
-ENV AGENT_URL=https://github.com/allexandercaneschi/all-mdm-android/releases/download/v1.0.0/all-mdm-agent-1.0.0.apk
+ENV AGENT_VERSION=1.2.0
+ENV AGENT_URL=https://github.com/allexandercaneschi/all-mdm-android/releases/download/v1.2.0/all-mdm-agent-1.2.0.apk
 
 # ALL MDM: marca exibida no painel
 ENV BRAND_NAME="ALL Tecnologias MDM"
